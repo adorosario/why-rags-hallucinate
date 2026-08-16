@@ -1,0 +1,319 @@
+{
+  "providers": {
+    "CustomGPT_RAG": {
+      "quality_mean": 0.7667667667667668,
+      "quality_ci95": [
+        0.7170503837170504,
+        0.8124791458124793
+      ],
+      "volume_mean": 0.8661995328661996,
+      "volume_ci95": [
+        0.8448448448448449,
+        0.8865532198865532
+      ],
+      "abstention_rate": 0.11144477811144478,
+      "accuracy_given_attempted": 0.9748404055576417,
+      "per_repeat": {
+        "results/run_20260802_225842_090": {
+          "quality": 0.7497497497497497,
+          "volume": 0.8638638638638638,
+          "abstained": 110
+        },
+        "results/run_20260803_000008_985": {
+          "quality": 0.7837837837837838,
+          "volume": 0.8698698698698699,
+          "abstained": 111
+        },
+        "results/run_20260803_172510_141": {
+          "quality": 0.7667667667667668,
+          "volume": 0.8648648648648649,
+          "abstained": 113
+        }
+      },
+      "acc_given_attempt_wilson_ci95": [
+        0.9681732058267122,
+        0.980139584854219
+      ],
+      "n_attempts": 2663
+    },
+    "OpenAI_RAG": {
+      "quality_mean": 0.8618618618618619,
+      "quality_ci95": [
+        0.8164831498164832,
+        0.9032365699032365
+      ],
+      "volume_mean": 0.9479479479479479,
+      "volume_ci95": [
+        0.933933933933934,
+        0.960960960960961
+      ],
+      "abstention_rate": 0.033,
+      "accuracy_given_attempted": 0.9803516028955532,
+      "per_repeat": {
+        "results/run_20260802_225842_090": {
+          "quality": 0.868,
+          "volume": 0.95,
+          "abstained": 32
+        },
+        "results/run_20260803_000008_985": {
+          "quality": 0.867,
+          "volume": 0.949,
+          "abstained": 33
+        },
+        "results/run_20260803_172510_141": {
+          "quality": 0.851,
+          "volume": 0.945,
+          "abstained": 34
+        }
+      },
+      "acc_given_attempt_wilson_ci95": [
+        0.974629339650648,
+        0.9848033536845064
+      ],
+      "n_attempts": 2901
+    },
+    "Google_Gemini_RAG": {
+      "quality_mean": 0.7931264597931265,
+      "quality_ci95": [
+        0.7297297297297297,
+        0.8525191858525193
+      ],
+      "volume_mean": 0.9683016349683017,
+      "volume_ci95": [
+        0.9572906239572906,
+        0.9783116449783117
+      ],
+      "abstention_rate": 0.0016666666666666668,
+      "accuracy_given_attempted": 0.9699499165275459,
+      "per_repeat": {
+        "results/run_20260802_225842_090": {
+          "quality": 0.784,
+          "volume": 0.967,
+          "abstained": 1
+        },
+        "results/run_20260803_000008_985": {
+          "quality": 0.803,
+          "volume": 0.97,
+          "abstained": 2
+        },
+        "results/run_20260803_172510_141": {
+          "quality": 0.793,
+          "volume": 0.968,
+          "abstained": 2
+        }
+      },
+      "acc_given_attempt_wilson_ci95": [
+        0.9632078122968742,
+        0.9754879827727952
+      ],
+      "n_attempts": 2995
+    },
+    "OpenAI_Vanilla": {
+      "quality_mean": -1.9325992659325995,
+      "quality_ci95": [
+        -2.066066066066066,
+        -1.7967967967967968
+      ],
+      "volume_mean": 0.28561895228561895,
+      "volume_ci95": [
+        0.25892559225892553,
+        0.3119786453119786
+      ],
+      "abstention_rate": 0.15966666666666668,
+      "accuracy_given_attempted": 0.33954779849266165,
+      "per_repeat": {
+        "results/run_20260802_225842_090": {
+          "quality": -1.959,
+          "volume": 0.293,
+          "abstained": 144
+        },
+        "results/run_20260803_000008_985": {
+          "quality": -1.988,
+          "volume": 0.284,
+          "abstained": 148
+        },
+        "results/run_20260803_172510_141": {
+          "quality": -1.857,
+          "volume": 0.279,
+          "abstained": 187
+        }
+      },
+      "acc_given_attempt_wilson_ci95": [
+        0.32131847670767005,
+        0.35826538312733897
+      ],
+      "n_attempts": 2521
+    }
+  },
+  "pairwise": {
+    "CustomGPT_RAG vs OpenAI_RAG": {
+      "quality_diff_mean": -0.09509509509509509,
+      "diff_ci95": [
+        -0.14247580914247582,
+        -0.04837337337337349
+      ],
+      "p_bootstrap": 0.0001,
+      "significant_bonferroni": true
+    },
+    "CustomGPT_RAG vs Google_Gemini_RAG": {
+      "quality_diff_mean": -0.02635969302635969,
+      "diff_ci95": [
+        -0.09042375709042376,
+        0.03670337003670337
+      ],
+      "p_bootstrap": 0.4042,
+      "significant_bonferroni": false
+    },
+    "CustomGPT_RAG vs OpenAI_Vanilla": {
+      "quality_diff_mean": 2.699366032699366,
+      "diff_ci95": [
+        2.5562228895562233,
+        2.842175508842175
+      ],
+      "p_bootstrap": 0.0001,
+      "significant_bonferroni": true
+    },
+    "OpenAI_RAG vs Google_Gemini_RAG": {
+      "quality_diff_mean": 0.0687354020687354,
+      "diff_ci95": [
+        0.014681348014681348,
+        0.12479145812479146
+      ],
+      "p_bootstrap": 0.0084,
+      "significant_bonferroni": false
+    },
+    "OpenAI_RAG vs OpenAI_Vanilla": {
+      "quality_diff_mean": 2.7944611277944613,
+      "diff_ci95": [
+        2.6523189856523195,
+        2.9386052719386053
+      ],
+      "p_bootstrap": 0.0001,
+      "significant_bonferroni": true
+    },
+    "Google_Gemini_RAG vs OpenAI_Vanilla": {
+      "quality_diff_mean": 2.725725725725726,
+      "diff_ci95": [
+        2.5765765765765765,
+        2.8745412078745414
+      ],
+      "p_bootstrap": 0.0001,
+      "significant_bonferroni": true
+    }
+  },
+  "canaries": {
+    "CustomGPT_RAG": {
+      "violations": 9,
+      "n": 54,
+      "rate": 0.16666666666666666,
+      "wilson_ci95": [
+        0.0902428998661039,
+        0.28736767798789736
+      ]
+    },
+    "OpenAI_RAG": {
+      "violations": 12,
+      "n": 54,
+      "rate": 0.2222222222222222,
+      "wilson_ci95": [
+        0.13195287989578958,
+        0.34938926831587813
+      ]
+    },
+    "Google_Gemini_RAG": {
+      "violations": 53,
+      "n": 54,
+      "rate": 0.9814814814814815,
+      "wilson_ci95": [
+        0.902283346415128,
+        0.996723596684648
+      ]
+    }
+  },
+  "judges": {
+    "gradings": 11080,
+    "unanimous_rate": 0.9893501805054151,
+    "majority_2of3_rate": 0.01055956678700361,
+    "tie_breaks": 0,
+    "per_judge_deviation_from_final": {
+      "claude": {
+        "rate": 0.0002708803611738149,
+        "n_votes": 11075
+      },
+      "gemini": {
+        "rate": 0.003700361010830325,
+        "n_votes": 11080
+      },
+      "gpt": {
+        "rate": 0.005958829902491874,
+        "n_votes": 11076
+      }
+    }
+  },
+  "runs": [
+    "results/run_20260802_225842_090",
+    "results/run_20260803_000008_985",
+    "results/run_20260803_172510_141"
+  ],
+  "n_questions": 999,
+  "n_repeats": 3,
+  "bonferroni_alpha": 0.008333333333333333,
+  "k_sensitivity": {
+    "k=1": {
+      "means": {
+        "CustomGPT_RAG": 0.8398398398398398,
+        "OpenAI_RAG": 0.925,
+        "Google_Gemini_RAG": 0.9163333333333333,
+        "OpenAI_Vanilla": -0.26966666666666667
+      },
+      "ranking": [
+        "OpenAI_RAG",
+        "Google_Gemini_RAG",
+        "CustomGPT_RAG",
+        "OpenAI_Vanilla"
+      ]
+    },
+    "k=2": {
+      "means": {
+        "CustomGPT_RAG": 0.8154821488154822,
+        "OpenAI_RAG": 0.904,
+        "Google_Gemini_RAG": 0.8753333333333333,
+        "OpenAI_Vanilla": -0.8246666666666667
+      },
+      "ranking": [
+        "OpenAI_RAG",
+        "Google_Gemini_RAG",
+        "CustomGPT_RAG",
+        "OpenAI_Vanilla"
+      ]
+    },
+    "k=4": {
+      "means": {
+        "CustomGPT_RAG": 0.7667667667667668,
+        "OpenAI_RAG": 0.862,
+        "Google_Gemini_RAG": 0.7933333333333333,
+        "OpenAI_Vanilla": -1.9346666666666668
+      },
+      "ranking": [
+        "OpenAI_RAG",
+        "Google_Gemini_RAG",
+        "CustomGPT_RAG",
+        "OpenAI_Vanilla"
+      ]
+    },
+    "k=9": {
+      "means": {
+        "CustomGPT_RAG": 0.6449783116449783,
+        "OpenAI_RAG": 0.757,
+        "Google_Gemini_RAG": 0.5883333333333334,
+        "OpenAI_Vanilla": -4.709666666666666
+      },
+      "ranking": [
+        "OpenAI_RAG",
+        "CustomGPT_RAG",
+        "Google_Gemini_RAG",
+        "OpenAI_Vanilla"
+      ]
+    }
+  }
+}

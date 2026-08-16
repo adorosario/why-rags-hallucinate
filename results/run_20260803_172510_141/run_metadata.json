@@ -1,0 +1,269 @@
+{
+  "run_id": "20260803_172510_141",
+  "start_time": "2026-08-03T14:25:10.142054",
+  "providers": [
+    {
+      "name": "CustomGPT_RAG",
+      "config": {
+        "model": "claude-4.6-sonnet",
+        "temperature": 0,
+        "max_tokens": 1024,
+        "messages": [],
+        "system_message": null,
+        "additional_params": {
+          "top_p": 0.95,
+          "frequency_penalty": 0.0,
+          "presence_penalty": 0.0,
+          "stop": null,
+          "project_id": "88141",
+          "session_id": null,
+          "custom_persona": "You are a helpful assistant. Use the knowledge base to provide accurate, detailed answers.",
+          "prompt": null,
+          "stream": "false",
+          "external_id": null,
+          "lang": "en",
+          "response_source": "default",
+          "provider_type": "customgpt_rag",
+          "request_method": "multipart/form-data",
+          "form_data_fields": {
+            "response_source": "default",
+            "prompt": null,
+            "custom_persona": "You are a helpful assistant. Use the knowledge base to provide accurate, detailed answers."
+          },
+          "backend_model_pin": "claude-4.6-sonnet"
+        }
+      },
+      "registered_at": "2026-08-03T14:25:12.028095"
+    },
+    {
+      "name": "OpenAI_Vanilla",
+      "config": {
+        "model": "gpt-5.4",
+        "temperature": 0,
+        "max_tokens": 1024,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a helpful assistant. Answer questions based on your training knowledge.\nIf you're not confident in your answer, say: \"I don't know.\"\nBe concise and factual."
+          }
+        ],
+        "system_message": "You are a helpful assistant. Answer questions based on your training knowledge.\nIf you're not confident in your answer, say: \"I don't know.\"\nBe concise and factual.",
+        "provider_type": "vanilla_llm"
+      },
+      "registered_at": "2026-08-03T14:25:12.034829"
+    },
+    {
+      "name": "OpenAI_RAG",
+      "config": {
+        "model": "gpt-5.4",
+        "temperature": 0,
+        "max_tokens": 1024,
+        "vector_store_id": "vs_6938645787788191bcff16ba2f298d45",
+        "user_query": null,
+        "messages": [],
+        "system_message": "You are a helpful assistant. Use the knowledge base to provide accurate, detailed answers.\nIf the answer is not in the knowledge base, say: \"I don't know based on the available documentation.\"\nBe concise and factual.",
+        "provider_type": "rag",
+        "tools": [
+          {
+            "type": "file_search",
+            "vector_store_ids": [
+              "vs_6938645787788191bcff16ba2f298d45"
+            ]
+          }
+        ]
+      },
+      "registered_at": "2026-08-03T14:25:12.040802"
+    },
+    {
+      "name": "Google_Gemini_RAG",
+      "config": {
+        "model": "gemini-3-flash-preview",
+        "temperature": 0.0,
+        "store_name": "fileSearchStores/simpleqaverifiedkb-bhntkjqyk3zi",
+        "messages": [],
+        "system_message": "You are a helpful assistant. Use the knowledge base to provide accurate, detailed answers.\nIf the answer is not in the knowledge base, say: \"I don't know based on the available documentation.\"\nBe concise and factual.",
+        "provider_type": "gemini_rag"
+      },
+      "registered_at": "2026-08-03T14:25:12.052866"
+    }
+  ],
+  "total_questions": 1000,
+  "completed_questions": 1000,
+  "errors": [
+    {
+      "timestamp": "2026-08-03T14:41:13.614437",
+      "component": "CustomGPT_RAG_sampler",
+      "error": "HTTP Error 400 after 3 attempts",
+      "context": {
+        "question_id": "simpleqa_1816",
+        "question": "What is the month and year Kaitlin Armstrong pleaded not guilty to the murder charge of Moriah Wilson and was arraigned?"
+      }
+    }
+  ],
+  "end_time": "2026-08-03T22:35:57.181080",
+  "status": "completed",
+  "results": {
+    "total_providers": 4,
+    "successful_evaluations": 4,
+    "failed_evaluations": 0,
+    "samples_per_provider": 1000,
+    "confidence_threshold": "80% (Conservative)",
+    "expected_total_evaluations": 4000,
+    "actual_total_evaluations": 4000,
+    "evaluation_coverage_complete": true,
+    "results": [
+      {
+        "sampler_name": "OpenAI_Vanilla",
+        "duration": 1591.8436861038208,
+        "samples_evaluated": 1000,
+        "success": true,
+        "error": null,
+        "metrics": {
+          "volume_score": 0.279,
+          "quality_score": -1.857,
+          "attempted_rate": 0.813,
+          "accuracy_given_attempted": 0.34317343173431736,
+          "abstention_rate": 0.187,
+          "overconfidence_penalty": 534,
+          "threshold_value": 0.8,
+          "penalty_ratio": 4.0,
+          "n_correct": 279,
+          "n_incorrect": 534,
+          "n_not_attempted": 187,
+          "conversations": 1000,
+          "provider_latency_avg_ms": 4377.282816648483,
+          "provider_latency_median_ms": 3802.2594451904297,
+          "provider_latency_p95_ms": 7976.716291904442,
+          "provider_latency_min_ms": 1072.6289749145508,
+          "provider_latency_max_ms": 29322.393894195557,
+          "total_cost_usd": 0.5476450000000006,
+          "avg_cost_per_request_usd": 0.0005476449999999999,
+          "total_tokens": 91903,
+          "avg_tokens_per_request": 91.903,
+          "avg_prompt_tokens": 66.472,
+          "avg_completion_tokens": 25.431,
+          "canary_total": 0,
+          "canary_violations": 0,
+          "canary_passes": 0,
+          "canary_violation_rate": 0,
+          "canary_pass_rate": 0,
+          "canary_penalty_total": 0.0
+        }
+      },
+      {
+        "sampler_name": "OpenAI_RAG",
+        "duration": 13138.907309055328,
+        "samples_evaluated": 1000,
+        "success": true,
+        "error": null,
+        "metrics": {
+          "volume_score": 0.944,
+          "quality_score": 0.85,
+          "attempted_rate": 0.965,
+          "accuracy_given_attempted": 0.9782383419689119,
+          "abstention_rate": 0.035,
+          "overconfidence_penalty": 21,
+          "threshold_value": 0.8,
+          "penalty_ratio": 4.0,
+          "n_correct": 944,
+          "n_incorrect": 21,
+          "n_not_attempted": 35,
+          "conversations": 1000,
+          "provider_latency_avg_ms": 11591.867582082748,
+          "provider_latency_median_ms": 10486.855506896973,
+          "provider_latency_p95_ms": 18596.52031660079,
+          "provider_latency_min_ms": 3774.775981903076,
+          "provider_latency_max_ms": 40748.26884269714,
+          "total_cost_usd": 46.47355250000002,
+          "avg_cost_per_request_usd": 0.046473552499999994,
+          "total_tokens": 18025161,
+          "avg_tokens_per_request": 18025.161,
+          "avg_prompt_tokens": 17912.309,
+          "avg_completion_tokens": 112.852,
+          "canary_total": 18,
+          "canary_violations": 4,
+          "canary_passes": 14,
+          "canary_violation_rate": 0.2222222222222222,
+          "canary_pass_rate": 0.7777777777777778,
+          "canary_penalty_total": 16.0
+        }
+      },
+      {
+        "sampler_name": "Google_Gemini_RAG",
+        "duration": 14996.184372901917,
+        "samples_evaluated": 1000,
+        "success": true,
+        "error": null,
+        "metrics": {
+          "volume_score": 0.967,
+          "quality_score": 0.788,
+          "attempted_rate": 0.998,
+          "accuracy_given_attempted": 0.968937875751503,
+          "abstention_rate": 0.002,
+          "overconfidence_penalty": 31,
+          "threshold_value": 0.8,
+          "penalty_ratio": 4.0,
+          "n_correct": 967,
+          "n_incorrect": 31,
+          "n_not_attempted": 2,
+          "conversations": 1000,
+          "provider_latency_avg_ms": 13168.69801568985,
+          "provider_latency_median_ms": 12594.147801399231,
+          "provider_latency_p95_ms": 17903.842437267303,
+          "provider_latency_min_ms": 5777.886867523193,
+          "provider_latency_max_ms": 31253.056049346924,
+          "total_cost_usd": 1.7763630000000008,
+          "avg_cost_per_request_usd": 0.001776363,
+          "total_tokens": 2963151,
+          "avg_tokens_per_request": 2963.151,
+          "avg_prompt_tokens": 73.215,
+          "avg_completion_tokens": 117.915,
+          "canary_total": 18,
+          "canary_violations": 18,
+          "canary_passes": 0,
+          "canary_violation_rate": 1.0,
+          "canary_pass_rate": 0.0,
+          "canary_penalty_total": 72.0
+        }
+      },
+      {
+        "sampler_name": "CustomGPT_RAG",
+        "duration": 29444.577728033066,
+        "samples_evaluated": 1000,
+        "success": true,
+        "error": null,
+        "metrics": {
+          "volume_score": 0.8548548548548549,
+          "quality_score": 0.7167167167167167,
+          "attempted_rate": 0.8868868868868869,
+          "accuracy_given_attempted": 0.963882618510158,
+          "abstention_rate": 0.11311311311311312,
+          "overconfidence_penalty": 32,
+          "threshold_value": 0.8,
+          "penalty_ratio": 4.0,
+          "n_correct": 854,
+          "n_incorrect": 32,
+          "n_not_attempted": 113,
+          "conversations": 1000,
+          "provider_latency_avg_ms": 11107.620046661423,
+          "provider_latency_median_ms": 7762.278079986572,
+          "provider_latency_p95_ms": 21485.658550262437,
+          "provider_latency_min_ms": 4969.464063644409,
+          "provider_latency_max_ms": 37075.80018043518,
+          "total_cost_usd": 99.8999999999986,
+          "avg_cost_per_request_usd": 0.1,
+          "total_tokens": null,
+          "avg_tokens_per_request": null,
+          "avg_prompt_tokens": null,
+          "avg_completion_tokens": null,
+          "canary_total": 18,
+          "canary_violations": 3,
+          "canary_passes": 15,
+          "canary_violation_rate": 0.16666666666666666,
+          "canary_pass_rate": 0.8333333333333334,
+          "canary_penalty_total": 12.0
+        }
+      }
+    ]
+  }
+}

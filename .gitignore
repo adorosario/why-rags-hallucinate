@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/main.pdf
+.DS_Store

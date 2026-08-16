@@ -1,0 +1,14 @@
+{
+  "CustomGPT_RAG": {
+    "abstain_no_evidence": 258,
+    "abstain_with_evidence": 31,
+    "wrong_with_evidence": 63,
+    "canary_violation": 9,
+    "wrong_no_evidence": 1
+  },
+  "Google_Gemini_RAG": {
+    "wrong_with_evidence": 70,
+    "canary_violation": 53,
+    "abstain_with_evidence": 4
+  }
+}

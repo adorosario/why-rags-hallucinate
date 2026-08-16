@@ -1,0 +1,42 @@
+# Core evaluation framework
+openai>=1.50.0
+anthropic>=0.30.0
+google-genai>=1.50.0
+requests>=2.30.0
+pandas>=2.0.0
+
+# Web scraping and content processing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Development and testing
+pytest>=8.0.0
+python-dotenv>=1.0.0
+
+# API server (optional)
+fastapi>=0.100.0
+uvicorn>=0.20.0
+
+# File processing
+PyPDF2>=3.0.0
+
+# Progress bars and utilities
+tqdm>=4.60.0
+blobfile>=3.0.0
+
+# Template engine for reports
+jinja2>=3.0.0
+
+# Statistical analysis
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Visualization and plotting
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Markdown processing for forensic reports
+markdown>=3.4.0
+# Testing (HTTP mocking + hang protection)
+responses>=0.24.0
+pytest-timeout>=2.2.0
